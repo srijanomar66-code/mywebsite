@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nature</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #174c38;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5),
+                        rgba(0,0,0,0.5)),
+                        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600");
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .about {
+            text-align: center;
+            padding: 45px 15%;
+        }
+
+        .about h2 {
+            color: #174c38;
+            margin-bottom: 15px;
+        }
+
+        .places {
+            padding: 30px 8% 50px;
+        }
+
+        .places h2 {
+            text-align: center;
+            color: #174c38;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px 15px 8px;
+            color: #174c38;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #174c38;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Explore Nature</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#places">Places</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Discover The Beauty of Nature</h1>
+        <p>Explore beautiful destinations and enjoy peaceful moments.</p>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Nature gives us peace, happiness and fresh energy.
+            Our website introduces some beautiful places where
+            you can experience the beauty of the natural world.
+        </p>
+    </section>
+
+    <section class="places" id="places">
+        <h2>Beautiful Destinations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+                     alt="Beautiful mountains">
+                <h3>Mountains</h3>
+                <p>Enjoy breathtaking mountain views and fresh air.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+                     alt="Beautiful lake">
+                <h3>Lakes</h3>
+                <p>Experience peaceful lakes surrounded by nature.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600"
+                     alt="Green forest">
+                <h3>Forests</h3>
+                <p>Explore green forests and beautiful wildlife.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Explore Nature. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
